@@ -1,0 +1,19 @@
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+level  success  first_att  clean  collisions  attempts  efficiency
+    1  1.000    1.000     0.998       0.00  1.00      0.895
+    2  1.000    1.000     0.998       0.00  1.00      0.788
+    3  1.000    1.000     0.994       0.01  1.00      0.712
+    4  1.000    0.983     0.954       0.03  1.02      0.582
+    5  0.981    0.960     0.904       0.09  1.06      0.465
+    6  0.985    0.896     0.800       0.20  1.13      0.375
+    7  0.902    0.575     0.356       1.38  1.60      0.253
+    8  0.700    0.242     0.125       2.95  2.23      0.173
+    9  0.267    0.031     0.015       6.97  2.80      0.130
+   10  0.052    0.000     0.000      11.68  2.97      0.113
+  all  0.789    nan     nan       2.33  1.58      nan
+train_sec [166, 173, 173] eval_sec [159, 136, 168]

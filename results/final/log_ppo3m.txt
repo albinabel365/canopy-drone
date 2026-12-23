@@ -1,0 +1,5 @@
+ppo3m seed 104: test 0.589 ood 0.603 (29.0 min)
+ppo3m seed 100: test 0.604 ood 0.608 (29.4 min)
+ppo3m seed 101: test 0.598 ood 0.587 (29.4 min)
+ppo3m seed 103: test 0.617 ood 0.613 (30.6 min)
+ppo3m seed 102: test 0.615 ood 0.625 (31.3 min)

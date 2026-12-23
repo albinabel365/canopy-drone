@@ -1,0 +1,5 @@
+oracle seed 100: test 1.000 ood 1.000 (4.9 min)
+oracle seed 101: test 1.000 ood 1.000 (4.9 min)
+oracle seed 102: test 1.000 ood 1.000 (4.9 min)
+oracle seed 104: test 1.000 ood 1.000 (4.9 min)
+oracle seed 103: test 1.000 ood 1.000 (4.9 min)

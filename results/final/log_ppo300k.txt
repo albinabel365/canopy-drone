@@ -1,0 +1,5 @@
+ppo300k seed 104: test 0.396 ood 0.000 (19.8 min)
+ppo300k seed 103: test 0.322 ood 0.040 (20.2 min)
+ppo300k seed 102: test 0.328 ood 0.000 (20.5 min)
+ppo300k seed 100: test 0.313 ood 0.001 (21.1 min)
+ppo300k seed 101: test 0.156 ood 0.000 (21.4 min)

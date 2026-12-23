@@ -1,0 +1,15 @@
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+ablation_no_retry_resumption seed 101: test 0.770 ood 0.789 (21.2 min)
+ablation_no_retry_resumption seed 100: test 0.777 ood 0.787 (21.9 min)
+ablation_no_retry_resumption seed 102: test 0.782 ood 0.789 (23.0 min)
+ablation_no_retry_resumption seed 103: test 0.771 ood 0.788 (23.6 min)
+ablation_no_retry_resumption seed 104: test 0.758 ood 0.777 (24.3 min)

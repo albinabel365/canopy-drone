@@ -1,0 +1,62 @@
+{
+ "1": {
+  "layers": 2,
+  "oracle_len": 22.63125,
+  "detour": 1.030532980306587,
+  "needs_descent": 0.0
+ },
+ "2": {
+  "layers": 3,
+  "oracle_len": 25.8,
+  "detour": 1.0451038424013954,
+  "needs_descent": 0.0
+ },
+ "3": {
+  "layers": 4,
+  "oracle_len": 29.53125,
+  "detour": 1.0795105340295486,
+  "needs_descent": 0.0
+ },
+ "4": {
+  "layers": 5,
+  "oracle_len": 34.8625,
+  "detour": 1.1130326635569145,
+  "needs_descent": 0.0
+ },
+ "5": {
+  "layers": 6,
+  "oracle_len": 40.05625,
+  "detour": 1.200469129506788,
+  "needs_descent": 0.0
+ },
+ "6": {
+  "layers": 7,
+  "oracle_len": 47.91875,
+  "detour": 1.2958108271694162,
+  "needs_descent": 0.0
+ },
+ "7": {
+  "layers": 8,
+  "oracle_len": 60.25,
+  "detour": 1.4951690607075818,
+  "needs_descent": 0.0
+ },
+ "8": {
+  "layers": 9,
+  "oracle_len": 74.5875,
+  "detour": 1.7500693944193793,
+  "needs_descent": 0.0
+ },
+ "9": {
+  "layers": 10,
+  "oracle_len": 99.08125,
+  "detour": 2.157517383637029,
+  "needs_descent": 0.0
+ },
+ "10": {
+  "layers": 11,
+  "oracle_len": 136.31875,
+  "detour": 2.7991563745958294,
+  "needs_descent": 0.3
+ }
+}

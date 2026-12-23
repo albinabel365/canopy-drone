@@ -1,0 +1,5 @@
+flights ready 252 oracle mean 79.9047619047619
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+trained 300013
+{'drones': 252, 'success': 0.9761904761904762, 'first_attempt': 0.873015873015873, 'collisions': 3.0277777777777777, 'steps': 1105, 'oracle_mean': 79.9047619047619}

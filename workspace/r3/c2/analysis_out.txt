@@ -1,0 +1,144 @@
+== R1 join match fraction 4800/4800 = 1.0000; train_sec [245, 244, 241] eval_sec [343, 329, 335]
+== R2 join match fraction 4800/4800 = 1.0000; train_sec [377, 375, 373] eval_sec [594, 583, 570]
+== R3 join match fraction 4800/4800 = 1.0000; train_sec [153, 150, 157] eval_sec [347, 363, 367]
+
+### Table 1: per-level Success@3 (pooled over seeds 0,1,2)
+level | B1 | R1 | R2 | R3
+1 | 1.000 | 1.000 | 1.000 | 1.000
+2 | 1.000 | 1.000 | 1.000 | 1.000
+3 | 1.000 | 1.000 | 1.000 | 1.000
+4 | 0.996 | 1.000 | 0.998 | 0.996
+5 | 0.979 | 0.985 | 0.981 | 0.983
+6 | 0.981 | 0.977 | 0.981 | 0.981
+7 | 0.900 | 0.908 | 0.894 | 0.875
+8 | 0.662 | 0.688 | 0.660 | 0.654
+9 | 0.287 | 0.275 | 0.290 | 0.231
+10 | 0.046 | 0.033 | 0.052 | 0.044
+8-10 | 0.332 | 0.332 | 0.334 | 0.310
+all | 0.785 | 0.787 | 0.786 | 0.776
+
+### Table 2: first-attempt success (derived: success & attempts==1)
+1 | 0.998 | 1.000 | 1.000 | 0.992
+2 | 0.998 | 1.000 | 0.998 | 0.998
+3 | 0.996 | 1.000 | 0.998 | 0.992
+4 | 0.979 | 0.977 | 0.992 | 0.958
+5 | 0.963 | 0.963 | 0.960 | 0.931
+6 | 0.896 | 0.883 | 0.908 | 0.802
+7 | 0.562 | 0.600 | 0.592 | 0.475
+8 | 0.235 | 0.229 | 0.210 | 0.185
+9 | 0.033 | 0.035 | 0.044 | 0.021
+10 | 0.004 | 0.000 | 0.000 | 0.002
+8-10 | 0.091 | 0.088 | 0.085 | 0.069
+all | 0.666 | 0.669 | 0.670 | 0.636
+
+### Table 3: collisions/flight | attempts/flight
+1 | 0.00/1.00 | 0.00/1.00 | 0.00/1.00 | 0.00/1.01
+2 | 0.02/1.00 | 0.03/1.00 | 0.04/1.00 | 0.02/1.00
+3 | 0.01/1.00 | 0.07/1.00 | 0.02/1.00 | 0.04/1.01
+4 | 0.07/1.02 | 0.07/1.02 | 0.11/1.01 | 0.15/1.05
+5 | 0.11/1.06 | 0.15/1.06 | 0.17/1.06 | 0.15/1.09
+6 | 0.22/1.13 | 0.25/1.14 | 0.37/1.12 | 0.29/1.23
+7 | 1.23/1.63 | 1.21/1.58 | 0.96/1.57 | 1.38/1.75
+8 | 3.31/2.26 | 2.89/2.25 | 2.79/2.29 | 3.53/2.35
+9 | 6.94/2.80 | 6.12/2.80 | 6.16/2.79 | 7.88/2.86
+10 | 11.23/2.97 | 9.57/2.99 | 9.74/2.98 | 11.30/2.99
+8-10 | 7.16/2.68 | 6.19/2.68 | 6.23/2.69 | 7.57/2.73
+all | 2.32/1.59 | 2.04/1.59 | 2.04/1.58 | 2.47/1.63
+
+### Table 4: per-seed L8-10 pooled Success@3 and overall
+B1 L8-10: [0.348, 0.325, 0.323] overall: [0.79, 0.783, 0.782] L10 per seed: [0.056, 0.037, 0.044]
+R1 L8-10: [0.327, 0.333, 0.335] overall: [0.786, 0.789, 0.785] L10 per seed: [0.031, 0.044, 0.025]
+R2 L8-10: [0.35, 0.321, 0.331] overall: [0.789, 0.783, 0.784] L10 per seed: [0.05, 0.044, 0.062]
+R3 L8-10: [0.306, 0.315, 0.308] overall: [0.774, 0.778, 0.777] L10 per seed: [0.044, 0.05, 0.037]
+
+### Table 5: L10 split by needs_descent
+B1 needs_descent n=144 succ 0.007 | no descent n=336 succ 0.062
+R1 needs_descent n=144 succ 0.014 | no descent n=336 succ 0.042
+R2 needs_descent n=144 succ 0.014 | no descent n=336 succ 0.068
+R3 needs_descent n=144 succ 0.007 | no descent n=336 succ 0.060
+
+### Table 6: C2 trigger statistics per level (eval), per flight / per attempt
+-- R1
+lvl | events/att | fired/att | supp/att | no_route/flt | cells/flt | replay len mean/med | abort rate | arrival rate | frac jump windows >=1 new | frac stay windows >=1 new | closures/flt | mass/flt | reprobe/flt | censored frac
+1 | 0.000 | 0.000 | 0.000 | 0.000 | 27 | nan/nan | 0.000 | 0.000 | nan | nan | 0.00 | 0.0 | 0.00 | 0.000
+2 | 0.002 | 0.002 | 0.000 | 0.000 | 36 | 6/6 | 0.000 | 1.000 | nan | nan | 0.00 | 0.0 | 0.00 | 1.000
+3 | 0.000 | 0.000 | 0.000 | 0.000 | 49 | nan/nan | 0.000 | 0.000 | nan | nan | 0.00 | 0.0 | 0.00 | 0.000
+4 | 0.024 | 0.022 | 0.002 | 0.000 | 71 | 18/20 | 0.000 | 1.000 | 1.000 | nan | 0.03 | 0.3 | 0.00 | 0.500
+5 | 0.075 | 0.063 | 0.012 | 0.000 | 100 | 28/24 | 0.000 | 1.000 | 1.000 | 1.000 | 0.09 | 1.7 | 0.00 | 0.447
+6 | 0.051 | 0.035 | 0.016 | 0.000 | 146 | 20/11 | 0.000 | 1.000 | 1.000 | 1.000 | 0.09 | 0.8 | 0.00 | 0.571
+7 | 0.670 | 0.533 | 0.137 | 0.000 | 238 | 20/14 | 0.000 | 1.000 | 0.965 | 0.936 | 1.47 | 25.1 | 0.12 | 0.238
+8 | 1.694 | 1.353 | 0.340 | 0.000 | 348 | 22/17 | 0.000 | 1.000 | 0.923 | 0.868 | 4.97 | 110.6 | 0.56 | 0.223
+9 | 3.234 | 2.590 | 0.644 | 0.000 | 488 | 25/19 | 0.000 | 1.000 | 0.837 | 0.778 | 11.36 | 365.2 | 2.20 | 0.168
+10 | 5.560 | 4.465 | 1.095 | 0.000 | 556 | 30/22 | 0.000 | 1.000 | 0.717 | 0.626 | 20.12 | 912.1 | 6.21 | 0.133
+8-10 | 3.667 | 2.941 | 0.726 | 0.000 | 464 | 28/20 | 0.000 | 1.000 | 0.778 | 0.702 | 12.15 | 462.6 | 2.99 | 0.156
+-- R2
+lvl | events/att | fired/att | supp/att | no_route/flt | cells/flt | replay len mean/med | abort rate | arrival rate | frac jump windows >=1 new | frac stay windows >=1 new | closures/flt | mass/flt | reprobe/flt | censored frac
+1 | 0.004 | 0.002 | 0.002 | 0.000 | 27 | 3/3 | 0.000 | 1.000 | nan | nan | 0.00 | 0.0 | 0.00 | 1.000
+2 | 0.004 | 0.004 | 0.000 | 0.000 | 36 | 21/21 | 0.000 | 1.000 | 1.000 | nan | 0.00 | 0.0 | 0.00 | 0.500
+3 | 0.006 | 0.006 | 0.000 | 0.000 | 48 | 10/5 | 0.000 | 1.000 | 1.000 | nan | 0.00 | 0.0 | 0.00 | 0.667
+4 | 0.031 | 0.027 | 0.004 | 0.000 | 70 | 13/9 | 0.000 | 1.000 | 1.000 | 1.000 | 0.00 | 0.0 | 0.00 | 0.267
+5 | 0.100 | 0.081 | 0.020 | 0.000 | 102 | 21/15 | 0.000 | 1.000 | 0.941 | 1.000 | 0.00 | 0.0 | 0.00 | 0.569
+6 | 0.109 | 0.091 | 0.019 | 0.000 | 144 | 17/11 | 0.000 | 1.000 | 1.000 | 1.000 | 0.00 | 0.0 | 0.00 | 0.390
+7 | 0.811 | 0.636 | 0.175 | 0.000 | 238 | 20/13 | 0.000 | 1.000 | 0.992 | 0.931 | 0.00 | 0.0 | 0.00 | 0.242
+8 | 1.740 | 1.403 | 0.337 | 0.000 | 358 | 21/16 | 0.000 | 1.000 | 0.937 | 0.896 | 0.00 | 0.0 | 0.00 | 0.212
+9 | 3.235 | 2.590 | 0.644 | 0.000 | 485 | 25/19 | 0.000 | 1.000 | 0.841 | 0.785 | 0.00 | 0.0 | 0.00 | 0.174
+10 | 5.575 | 4.470 | 1.106 | 0.000 | 556 | 31/23 | 0.000 | 1.000 | 0.728 | 0.630 | 0.00 | 0.0 | 0.00 | 0.132
+8-10 | 3.674 | 2.947 | 0.727 | 0.000 | 466 | 28/20 | 0.000 | 1.000 | 0.788 | 0.709 | 0.00 | 0.0 | 0.00 | 0.156
+-- R3
+lvl | events/att | fired/att | supp/att | no_route/flt | cells/flt | replay len mean/med | abort rate | arrival rate | frac jump windows >=1 new | frac stay windows >=1 new | closures/flt | mass/flt | reprobe/flt | censored frac
+1 | 0.240 | 0.184 | 0.056 | 0.000 | 28 | 4/1 | 0.000 | 1.000 | 1.000 | nan | 0.00 | 0.0 | 0.00 | 0.940
+2 | 0.272 | 0.220 | 0.052 | 0.000 | 36 | 5/1 | 0.000 | 1.000 | 1.000 | 1.000 | 0.00 | 0.0 | 0.00 | 0.885
+3 | 0.486 | 0.382 | 0.103 | 0.000 | 50 | 8/2 | 0.000 | 1.000 | 1.000 | 1.000 | 0.00 | 0.0 | 0.00 | 0.694
+4 | 0.646 | 0.545 | 0.101 | 0.000 | 71 | 10/2 | 0.000 | 1.000 | 1.000 | 1.000 | 0.01 | 0.0 | 0.00 | 0.492
+5 | 0.964 | 0.778 | 0.185 | 0.000 | 103 | 14/7 | 0.000 | 1.000 | 1.000 | 1.000 | 0.05 | 0.4 | 0.00 | 0.365
+6 | 1.228 | 0.986 | 0.242 | 0.000 | 149 | 14/9 | 0.000 | 1.000 | 1.000 | 1.000 | 0.11 | 0.5 | 0.00 | 0.264
+7 | 1.665 | 1.335 | 0.329 | 0.000 | 244 | 18/11 | 0.000 | 1.000 | 0.981 | 0.995 | 0.93 | 12.7 | 0.12 | 0.227
+8 | 2.134 | 1.715 | 0.419 | 0.000 | 351 | 20/14 | 0.000 | 1.000 | 0.967 | 0.955 | 3.09 | 61.2 | 0.85 | 0.203
+9 | 2.900 | 2.323 | 0.577 | 0.000 | 477 | 25/18 | 0.000 | 1.000 | 0.892 | 0.928 | 6.16 | 195.2 | 2.24 | 0.151
+10 | 4.171 | 3.349 | 0.821 | 0.000 | 532 | 30/22 | 0.000 | 1.000 | 0.782 | 0.764 | 11.58 | 685.8 | 6.77 | 0.116
+8-10 | 3.143 | 2.522 | 0.621 | 0.000 | 453 | 26/19 | 0.000 | 1.000 | 0.851 | 0.851 | 6.95 | 314.1 | 3.29 | 0.144
+
+### Table 7: learned scalar f, J/S EMAs (final, per seed), counters per phase
+R1 seed 0 f=16.000 J=9.61 S=10.99 nJ=4486 nS=1153 {"train": {"eligible": 150615, "events": 1714, "fired": 1357, "supp": 357, "no_route": 0, "closures": 1761, "close_mass": 50118, "windows_J": 1072, "windows_S": 290, "censored": 318, "arrivals": 1232, "aborts": 0, "jumps": 1357}, "eval": {"eligible": 316876, "events": 5092, "fired": 4068, "supp": 1024, "no_route": 0, "closures": 6259, "close_mass": 232616, "windows_J": 3414, "windows_S": 863, "censored": 811, "arrivals": 3769, "aborts": 0, "jumps": 4068}}
+R1 seed 1 f=16.000 J=7.45 S=12.40 nJ=4230 nS=1040 {"train": {"eligible": 156891, "events": 1547, "fired": 1251, "supp": 296, "no_route": 0, "closures": 1675, "close_mass": 45145, "windows_J": 1004, "windows_S": 234, "censored": 276, "arrivals": 1165, "aborts": 0, "jumps": 1251}, "eval": {"eligible": 322991, "events": 4809, "fired": 3841, "supp": 968, "no_route": 0, "closures": 6021, "close_mass": 229148, "windows_J": 3226, "windows_S": 806, "censored": 771, "arrivals": 3563, "aborts": 0, "jumps": 3841}}
+R1 seed 2 f=6.678 J=12.81 S=11.90 nJ=4351 nS=1062 {"train": {"eligible": 147375, "events": 1689, "fired": 1340, "supp": 349, "no_route": 0, "closures": 1798, "close_mass": 71259, "windows_J": 1093, "windows_S": 281, "censored": 268, "arrivals": 1243, "aborts": 0, "jumps": 1340}, "eval": {"eligible": 317571, "events": 4810, "fired": 3883, "supp": 927, "no_route": 0, "closures": 5990, "close_mass": 214948, "windows_J": 3258, "windows_S": 781, "censored": 762, "arrivals": 3581, "aborts": 0, "jumps": 3883}}
+R2 seed 0 f=16.000 J=13.38 S=18.91 nJ=4466 nS=1131 {"train": {"eligible": 152962, "events": 1606, "fired": 1265, "supp": 341, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 961, "windows_S": 264, "censored": 326, "arrivals": 1134, "aborts": 0, "jumps": 1265}, "eval": {"eligible": 306366, "events": 5198, "fired": 4158, "supp": 1040, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 3505, "windows_S": 867, "censored": 821, "arrivals": 3860, "aborts": 0, "jumps": 4158}}
+R2 seed 1 f=16.000 J=9.08 S=11.99 nJ=4210 nS=1024 {"train": {"eligible": 162380, "events": 1485, "fired": 1200, "supp": 285, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 948, "windows_S": 220, "censored": 279, "arrivals": 1108, "aborts": 0, "jumps": 1200}, "eval": {"eligible": 322296, "events": 4857, "fired": 3879, "supp": 978, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 3262, "windows_S": 804, "censored": 787, "arrivals": 3581, "aborts": 0, "jumps": 3879}}
+R2 seed 2 f=2.486 J=11.15 S=12.26 nJ=4306 nS=1068 {"train": {"eligible": 150950, "events": 1592, "fired": 1269, "supp": 323, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 1036, "windows_S": 266, "censored": 238, "arrivals": 1172, "aborts": 0, "jumps": 1269}, "eval": {"eligible": 319147, "events": 4881, "fired": 3933, "supp": 948, "no_route": 0, "closures": 0, "close_mass": 0, "windows_J": 3270, "windows_S": 802, "censored": 800, "arrivals": 3613, "aborts": 0, "jumps": 3933}}
+R3 seed 0 f=1.000 J=15.57 S=27.48 nJ=4435 nS=1068 {"train": {"eligible": 154391, "events": 1645, "fired": 1331, "supp": 314, "no_route": 0, "closures": 955, "close_mass": 30629, "windows_J": 1018, "windows_S": 253, "censored": 348, "arrivals": 1217, "aborts": 0, "jumps": 1331}, "eval": {"eligible": 345698, "events": 5226, "fired": 4184, "supp": 1042, "no_route": 0, "closures": 3294, "close_mass": 148580, "windows_J": 3417, "windows_S": 815, "censored": 987, "arrivals": 3941, "aborts": 0, "jumps": 4184}}
+R3 seed 1 f=1.000 J=10.44 S=17.38 nJ=4413 nS=1070 {"train": {"eligible": 154020, "events": 1683, "fired": 1337, "supp": 346, "no_route": 0, "closures": 854, "close_mass": 18177, "windows_J": 1025, "windows_S": 258, "censored": 366, "arrivals": 1215, "aborts": 0, "jumps": 1337}, "eval": {"eligible": 351092, "events": 5206, "fired": 4181, "supp": 1025, "no_route": 0, "closures": 3648, "close_mass": 149986, "windows_J": 3388, "windows_S": 812, "censored": 1006, "arrivals": 3928, "aborts": 0, "jumps": 4181}}
+R3 seed 2 f=1.000 J=16.78 S=17.14 nJ=4570 nS=1108 {"train": {"eligible": 150977, "events": 1743, "fired": 1386, "supp": 357, "no_route": 0, "closures": 946, "close_mass": 30730, "windows_J": 1084, "windows_S": 281, "censored": 351, "arrivals": 1269, "aborts": 0, "jumps": 1386}, "eval": {"eligible": 349475, "events": 5337, "fired": 4299, "supp": 1038, "no_route": 0, "closures": 3551, "close_mass": 156550, "windows_J": 3486, "windows_S": 827, "censored": 1024, "arrivals": 4046, "aborts": 0, "jumps": 4299}}
+
+### Table 8: eval triggers: fired per attempt on L8-10 (matching of R3 to R1) and across L1-6 (events per 100 steps)
+R1 L1-6 fired/attempt 0.021; events per 100 steps 0.035; mean steps 78
+R1 L7 fired/attempt 0.533; events per 100 steps 0.286; mean steps 371
+R1 L8-10 fired/attempt 2.941; events per 100 steps 0.808; mean steps 1216
+R2 L1-6 fired/attempt 0.037; events per 100 steps 0.060; mean steps 77
+R2 L7 fired/attempt 0.636; events per 100 steps 0.345; mean steps 369
+R2 L8-10 fired/attempt 2.947; events per 100 steps 0.810; mean steps 1219
+R3 L1-6 fired/attempt 0.536; events per 100 steps 0.817; mean steps 87
+R3 L7 fired/attempt 1.335; events per 100 steps 0.692; mean steps 420
+R3 L8-10 fired/attempt 2.522; events per 100 steps 0.694; mean steps 1238
+
+### Table 9: differences on L8-10 pooled (flight bootstrap 95% CI; flights treated as independent, optimistic)
+R1-B1: +0.000 CI [-0.034,+0.036]
+   per-seed: [-0.021, 0.008, 0.012]
+R1-R3: +0.022 CI [-0.013,+0.058]
+   per-seed: [0.021, 0.019, 0.027]
+R1-R2: -0.002 CI [-0.036,+0.032]
+   per-seed: [-0.023, 0.012, 0.004]
+R2-B1: +0.002 CI [-0.033,+0.037]
+   per-seed: [0.002, -0.004, 0.008]
+R3-B1: -0.022 CI [-0.056,+0.012]
+   per-seed: [-0.042, -0.01, -0.015]
+
+### Decision rules
+MAIN-B1 L8-10 = +0.000; same sign 3/3 seeds = False; first-attempt L8-10 = 0.088; MAIN-R3 = +0.022; MAIN-R2 = -0.002; abort rate (eval, c2 jumps) = 0.0000
+H_C2: REFUTED
+CLOSURE JUSTIFIED (MAIN-R2 >= 0.03): REFUTED (not supported; |diff|<=0.02 -> simpler R2)
+Stall detection matters (MAIN-R3 >= 0.04): REFUTED
+Selection safety: overall R1 0.787 >= B1-0.01 = 0.775: True; coll/flight 2.04 <= 4: True; <=2.5: True
+Point predictions: L8 first-attempt 0.229 >= .40: False; L9 first 0.035 >= .15: False; L10 0.033 >= .10: False; L8-10 pooled 0.332 >= .41: False
+Stop bar: overall 0.787 >= .88 and L10 0.033 >= .65: False
+L7 R1 0.908 vs B1 0.900 (failure mode iv)
+Failure-mode (vi): suppressed vs fired window outcome means: R1: J=14.20 S=16.64; R2: J=14.61 S=17.21; R3: J=19.93 S=29.00

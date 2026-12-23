@@ -1,0 +1,24 @@
+INFO KEYS (act): ['active', 'new_attempt', 'new_flight', 'slot']
+INFO KEYS (observe): ['active', 'active_before', 'attempt_failed', 'collided', 'flight_done', 'new_attempt', 'new_flight', 'reached', 'slot']
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Work\claude_code\medium_articles\canopy\harness\run.py", line 277, in <module>
+    main()
+  File "C:\Work\claude_code\medium_articles\canopy\harness\run.py", line 257, in main
+    res = [run_one(j) for j in jobs]
+           ^^^^^^^^^^
+  File "C:\Work\claude_code\medium_articles\canopy\harness\run.py", line 229, in run_one
+    curve, used = train(agent, budget, seed) if budget > 0 else ([], 0)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Work\claude_code\medium_articles\canopy\harness\run.py", line 178, in train
+    _loop(agent, env, budget=budget, on_records=on_rec)
+  File "C:\Work\claude_code\medium_articles\canopy\harness\run.py", line 152, in _loop
+    a = agent.act(obs, info)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Work\claude_code\medium_articles\canopy\workspace/r3/c1/agent.py", line 165, in act
+    self._select(rows_na)
+  File "C:\Work\claude_code\medium_articles\canopy\workspace/r3/c1/agent.py", line 375, in _select
+    cds = torch.sigmoid(self.O(xd))[:, 1].numpy().reshape(-1, 6, 8) if (self.occ and self.gate_open and self.o_bonus) else None
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: cannot reshape array of size 467 into shape (6,8)

@@ -1,0 +1,6 @@
+level  success  first_att  clean  collisions  attempts  efficiency
+    3  0.688    0.625     0.500       0.44  1.72      0.502
+    6  0.750    0.438     0.062       6.03  1.84      0.234
+    9  0.000    0.000     0.000      51.34  3.00      0.000
+  all  0.479    nan     nan      19.27  2.19      nan
+train_sec [67] eval_sec [86]

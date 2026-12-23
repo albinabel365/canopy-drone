@@ -1,0 +1,5 @@
+random seed 102: test 0.001 ood 0.000 (3.5 min)
+random seed 103: test 0.001 ood 0.001 (3.6 min)
+random seed 104: test 0.001 ood 0.001 (3.7 min)
+random seed 101: test 0.000 ood 0.000 (3.8 min)
+random seed 100: test 0.001 ood 0.000 (3.9 min)

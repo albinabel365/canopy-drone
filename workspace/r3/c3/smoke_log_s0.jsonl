@@ -1,0 +1,55 @@
+{"phase": "train", "idx": 0, "cells_visited": 57, "steps": 103, "reached": true, "attempts": 1, "coll1": 4, "collT": 4, "replays": 0, "replay_aborts": 0, "disc_last100": 53}
+{"phase": "train", "idx": 1, "cells_visited": 61, "steps": 121, "reached": true, "attempts": 2, "coll1": 2, "collT": 2, "replays": 1, "replay_aborts": 0, "disc_last100": 14}
+{"phase": "train", "idx": 2, "cells_visited": 92, "steps": 123, "reached": true, "attempts": 1, "coll1": 7, "collT": 7, "replays": 0, "replay_aborts": 0, "disc_last100": 75}
+{"phase": "train", "idx": 3, "cells_visited": 66, "steps": 136, "reached": true, "attempts": 2, "coll1": 6, "collT": 6, "replays": 1, "replay_aborts": 0, "disc_last100": 3}
+{"phase": "train", "idx": 4, "cells_visited": 87, "steps": 145, "reached": true, "attempts": 1, "coll1": 23, "collT": 23, "replays": 0, "replay_aborts": 0, "disc_last100": 58}
+{"phase": "train", "idx": 5, "cells_visited": 105, "steps": 152, "reached": true, "attempts": 1, "coll1": 19, "collT": 19, "replays": 0, "replay_aborts": 0, "disc_last100": 65}
+{"phase": "train", "idx": 6, "cells_visited": 117, "steps": 155, "reached": true, "attempts": 1, "coll1": 7, "collT": 7, "replays": 0, "replay_aborts": 0, "disc_last100": 74}
+{"phase": "eval", "idx": 7, "cells_visited": 33, "steps": 34, "reached": true, "attempts": 1, "coll1": 1, "collT": 1, "replays": 0, "replay_aborts": 0, "disc_last100": 32}
+{"phase": "eval", "idx": 8, "cells_visited": 38, "steps": 193, "reached": true, "attempts": 2, "coll1": 9, "collT": 9, "replays": 1, "replay_aborts": 0, "disc_last100": 1}
+{"phase": "eval", "idx": 9, "cells_visited": 73, "steps": 243, "reached": true, "attempts": 2, "coll1": 20, "collT": 20, "replays": 1, "replay_aborts": 0, "disc_last100": 7}
+{"phase": "eval", "idx": 10, "cells_visited": 40, "steps": 253, "reached": true, "attempts": 2, "coll1": 7, "collT": 10, "replays": 1, "replay_aborts": 0, "disc_last100": 12}
+{"phase": "eval", "idx": 11, "cells_visited": 83, "steps": 385, "reached": true, "attempts": 2, "coll1": 19, "collT": 44, "replays": 1, "replay_aborts": 0, "disc_last100": 34}
+{"phase": "eval", "idx": 12, "cells_visited": 47, "steps": 396, "reached": false, "attempts": 3, "coll1": 7, "collT": 7, "replays": 2, "replay_aborts": 0, "disc_last100": 13, "n_open_final": 47}
+{"phase": "eval", "idx": 13, "cells_visited": 42, "steps": 432, "reached": false, "attempts": 3, "coll1": 7, "collT": 9, "replays": 2, "replay_aborts": 0, "disc_last100": 3, "n_open_final": 40}
+{"phase": "eval", "idx": 14, "cells_visited": 45, "steps": 444, "reached": false, "attempts": 3, "coll1": 10, "collT": 13, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 45}
+{"phase": "eval", "idx": 15, "cells_visited": 39, "steps": 444, "reached": false, "attempts": 3, "coll1": 3, "collT": 3, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 38}
+{"phase": "eval", "idx": 16, "cells_visited": 33, "steps": 444, "reached": false, "attempts": 3, "coll1": 1, "collT": 9, "replays": 2, "replay_aborts": 0, "disc_last100": 3, "n_open_final": 33}
+{"phase": "eval", "idx": 17, "cells_visited": 39, "steps": 456, "reached": false, "attempts": 3, "coll1": 11, "collT": 13, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 38}
+{"phase": "eval", "idx": 18, "cells_visited": 39, "steps": 456, "reached": false, "attempts": 3, "coll1": 3, "collT": 5, "replays": 2, "replay_aborts": 0, "disc_last100": 3, "n_open_final": 39}
+{"phase": "eval", "idx": 19, "cells_visited": 32, "steps": 468, "reached": false, "attempts": 3, "coll1": 7, "collT": 9, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 32}
+{"phase": "eval", "idx": 20, "cells_visited": 33, "steps": 480, "reached": false, "attempts": 3, "coll1": 6, "collT": 7, "replays": 2, "replay_aborts": 0, "disc_last100": 2, "n_open_final": 33}
+{"phase": "eval", "idx": 21, "cells_visited": 42, "steps": 516, "reached": false, "attempts": 3, "coll1": 4, "collT": 7, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 41}
+{"phase": "eval", "idx": 22, "cells_visited": 56, "steps": 528, "reached": false, "attempts": 3, "coll1": 6, "collT": 9, "replays": 2, "replay_aborts": 0, "disc_last100": 12, "n_open_final": 55}
+{"phase": "eval", "idx": 23, "cells_visited": 44, "steps": 540, "reached": false, "attempts": 3, "coll1": 9, "collT": 13, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 44}
+{"phase": "eval", "idx": 24, "cells_visited": 69, "steps": 600, "reached": false, "attempts": 3, "coll1": 24, "collT": 34, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 68}
+{"phase": "eval", "idx": 25, "cells_visited": 76, "steps": 636, "reached": false, "attempts": 3, "coll1": 13, "collT": 19, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 74}
+{"phase": "eval", "idx": 26, "cells_visited": 79, "steps": 636, "reached": false, "attempts": 3, "coll1": 23, "collT": 25, "replays": 2, "replay_aborts": 0, "disc_last100": 3, "n_open_final": 77}
+{"phase": "eval", "idx": 27, "cells_visited": 46, "steps": 648, "reached": false, "attempts": 3, "coll1": 24, "collT": 30, "replays": 2, "replay_aborts": 0, "disc_last100": 2, "n_open_final": 43}
+{"phase": "eval", "idx": 28, "cells_visited": 62, "steps": 660, "reached": false, "attempts": 3, "coll1": 7, "collT": 10, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 62}
+{"phase": "eval", "idx": 29, "cells_visited": 57, "steps": 660, "reached": false, "attempts": 3, "coll1": 28, "collT": 41, "replays": 2, "replay_aborts": 0, "disc_last100": 2, "n_open_final": 56}
+{"phase": "eval", "idx": 30, "cells_visited": 54, "steps": 672, "reached": false, "attempts": 3, "coll1": 14, "collT": 20, "replays": 2, "replay_aborts": 0, "disc_last100": 2, "n_open_final": 53}
+{"phase": "eval", "idx": 31, "cells_visited": 40, "steps": 672, "reached": false, "attempts": 3, "coll1": 28, "collT": 31, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 40}
+{"phase": "eval", "idx": 32, "cells_visited": 68, "steps": 684, "reached": false, "attempts": 3, "coll1": 29, "collT": 31, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 67}
+{"phase": "eval", "idx": 33, "cells_visited": 77, "steps": 708, "reached": false, "attempts": 3, "coll1": 26, "collT": 36, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 77}
+{"phase": "eval", "idx": 34, "cells_visited": 40, "steps": 720, "reached": false, "attempts": 3, "coll1": 2, "collT": 2, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 39}
+{"phase": "eval", "idx": 35, "cells_visited": 58, "steps": 720, "reached": false, "attempts": 3, "coll1": 7, "collT": 7, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 58}
+{"phase": "eval", "idx": 36, "cells_visited": 98, "steps": 732, "reached": false, "attempts": 3, "coll1": 19, "collT": 45, "replays": 2, "replay_aborts": 0, "disc_last100": 19, "n_open_final": 97}
+{"phase": "eval", "idx": 37, "cells_visited": 61, "steps": 780, "reached": false, "attempts": 3, "coll1": 4, "collT": 4, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 61}
+{"phase": "eval", "idx": 38, "cells_visited": 118, "steps": 792, "reached": false, "attempts": 3, "coll1": 23, "collT": 37, "replays": 2, "replay_aborts": 0, "disc_last100": 4, "n_open_final": 116}
+{"phase": "eval", "idx": 39, "cells_visited": 73, "steps": 1104, "reached": false, "attempts": 3, "coll1": 5, "collT": 22, "replays": 2, "replay_aborts": 0, "disc_last100": 2, "n_open_final": 71}
+{"phase": "eval", "idx": 40, "cells_visited": 33, "steps": 1116, "reached": false, "attempts": 3, "coll1": 22, "collT": 22, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 32}
+{"phase": "eval", "idx": 41, "cells_visited": 71, "steps": 1152, "reached": false, "attempts": 3, "coll1": 18, "collT": 33, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 70}
+{"phase": "eval", "idx": 42, "cells_visited": 14, "steps": 1176, "reached": false, "attempts": 3, "coll1": 18, "collT": 21, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 14}
+{"phase": "eval", "idx": 43, "cells_visited": 77, "steps": 1200, "reached": false, "attempts": 3, "coll1": 32, "collT": 43, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 76}
+{"phase": "eval", "idx": 44, "cells_visited": 12, "steps": 1236, "reached": false, "attempts": 3, "coll1": 16, "collT": 16, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 12}
+{"phase": "eval", "idx": 45, "cells_visited": 66, "steps": 1272, "reached": false, "attempts": 3, "coll1": 19, "collT": 31, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 62}
+{"phase": "eval", "idx": 46, "cells_visited": 84, "steps": 1284, "reached": false, "attempts": 3, "coll1": 9, "collT": 25, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 82}
+{"phase": "eval", "idx": 47, "cells_visited": 38, "steps": 1284, "reached": false, "attempts": 3, "coll1": 15, "collT": 15, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 37}
+{"phase": "eval", "idx": 48, "cells_visited": 80, "steps": 1296, "reached": false, "attempts": 3, "coll1": 5, "collT": 37, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 79}
+{"phase": "eval", "idx": 49, "cells_visited": 55, "steps": 1308, "reached": false, "attempts": 3, "coll1": 17, "collT": 23, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 55}
+{"phase": "eval", "idx": 50, "cells_visited": 54, "steps": 1320, "reached": false, "attempts": 3, "coll1": 1, "collT": 8, "replays": 2, "replay_aborts": 0, "disc_last100": 1, "n_open_final": 53}
+{"phase": "eval", "idx": 51, "cells_visited": 85, "steps": 1320, "reached": false, "attempts": 3, "coll1": 6, "collT": 24, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 84}
+{"phase": "eval", "idx": 52, "cells_visited": 21, "steps": 1380, "reached": false, "attempts": 3, "coll1": 16, "collT": 16, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 19}
+{"phase": "eval", "idx": 53, "cells_visited": 94, "steps": 1476, "reached": false, "attempts": 3, "coll1": 4, "collT": 24, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 93}
+{"phase": "eval", "idx": 54, "cells_visited": 92, "steps": 1500, "reached": false, "attempts": 3, "coll1": 30, "collT": 65, "replays": 2, "replay_aborts": 0, "disc_last100": 0, "n_open_final": 90}

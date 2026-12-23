@@ -1,0 +1,22 @@
+C:\Work\claude_code\medium_articles\canopy\workspace\r1\c3\agent.py:335: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:836.)
+  self.last_loss = float(loss)
+C:\Work\claude_code\medium_articles\canopy\workspace\r1\c3\agent.py:335: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:836.)
+  self.last_loss = float(loss)
+C:\Work\claude_code\medium_articles\canopy\workspace\r1\c3\agent.py:335: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:836.)
+  self.last_loss = float(loss)
+level  success  first_att  clean  collisions  attempts  efficiency
+    1  0.000    0.000     0.000       0.01  3.00      0.000
+    2  0.000    0.000     0.000       0.01  3.00      0.000
+    3  0.000    0.000     0.000       0.04  3.00      0.000
+    4  0.000    0.000     0.000       0.03  3.00      0.000
+    5  0.000    0.000     0.000       0.03  3.00      0.000
+    6  0.000    0.000     0.000       0.05  3.00      0.000
+    7  0.000    0.000     0.000       0.04  3.00      0.000
+    8  0.000    0.000     0.000       0.05  3.00      0.000
+    9  0.000    0.000     0.000       0.15  3.00      0.000
+   10  0.000    0.000     0.000       0.30  3.00      0.000
+  all  0.000    nan     nan       0.07  3.00      nan
+train_sec [142, 140, 140] eval_sec [359, 348, 354]
